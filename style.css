@@ -7,6 +7,7 @@
 .navbar {
   background-color: rgb(19, 25, 33);
   height: 55px;
+  width: 208.4vh;
   color: white;
   display: flex;
   align-items: center;
@@ -53,7 +54,7 @@
   display: flex;
   justify-content: space-evenly;
   background-color: red;
-  width: 900px;
+  width: 110vh;
   height: 40px;
   border-radius: 5px;
   border: none;
@@ -119,6 +120,7 @@
 .panel {
   background-color: rgb(35, 47, 62);
   height: 39px;
+  width: 208.4vh;
   display: flex;
   color: white;
   align-items: center;
@@ -144,7 +146,7 @@
   background-image: url(images/1bg.jpg);
   background-size: cover;
   height: 600px;
-  width: 100%;
+  width: 208.4vh;
   display: inline-block;
 }
 
@@ -167,7 +169,7 @@
 .box {
   border: none;
   height: 400px;
-  width: 23%;
+  width: 49vh;
   background-color: white;
   margin-top: 1rem;
   margin-bottom: 1rem;
@@ -196,7 +198,7 @@
 
 .back-to-top {
   height: 3rem;
-  width: 100%;
+  width: 208.4vh;
   background-color: rgb(72, 87, 105);
   display: flex;
   justify-content: center;
@@ -209,7 +211,7 @@
 }
 
 .below {
-  width: 100%;
+  width: 208.4vh;
   height: 20rem;
   background-color: rgb(35, 47, 62);
   display: flex;
@@ -217,7 +219,7 @@
 }
 
 .end {
-  width: 100%;
+  width: 208.4vh;
   height: 5rem;
   background-color: rgb(19, 26, 34);
   display: flex;
